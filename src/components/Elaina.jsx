@@ -60,7 +60,7 @@ export default function Elaina() {
         <span className="elaina-stage" style={{ '--elaina-tilt': `${tilt}deg` }}>
           <span className={`elaina-motion${hovered ? ' is-hovered' : ''}${action ? ' is-casting' : ''}`}>
             <span className="elaina-aura" aria-hidden="true" />
-            <img src="/elaina-pixel.png" alt="Elaina chibi pixel" draggable="false" className="elaina-sprite" />
+            <img src={`${import.meta.env.BASE_URL}elaina-pixel.png`} alt="Elaina chibi pixel" draggable="false" className="elaina-sprite" />
             <span className="elaina-eyes" aria-hidden="true" />
             <span className="elaina-spark elaina-spark-one" aria-hidden="true">✦</span>
             <span className="elaina-spark elaina-spark-two" aria-hidden="true">✧</span>
